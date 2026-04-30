@@ -1,0 +1,22 @@
+pair,cosine_similarity
+"('hunan-guomin-ribao', 'xinxinxinwen')",0.4399869493638194
+"('beijingribao', 'shenbao')",0.40308756619869446
+"('shangwu-ribao', 'xinxinxinwen')",0.3928104641272184
+"('hunan-guomin-ribao', 'shangwu-ribao')",0.3794587499468631
+"('hunan-guomin-ribao', 'shenbao')",0.3513579371606513
+"('shangwu-ribao', 'shenbao')",0.3471582180556671
+"('shenbao', 'xinxinxinwen')",0.33965237190740766
+"('beijingribao', 'shangwu-ribao')",0.31896982822430053
+"('beijingribao', 'hunan-guomin-ribao')",0.29438768400484394
+"('hunan-guomin-ribao', 'yuehuabao')",0.28600381239232425
+"('shangwu-ribao', 'yuehuabao')",0.2793873263097009
+"('shenbao', 'yuehuabao')",0.27859266068732175
+"('hunan-guomin-ribao', 'jiangshengbao')",0.2671224047288104
+"('jiangshengbao', 'shenbao')",0.260654925876305
+"('jiangshengbao', 'shangwu-ribao')",0.25960197621944137
+"('xinxinxinwen', 'yuehuabao')",0.25737879601017877
+"('beijingribao', 'yuehuabao')",0.2560329124820688
+"('jiangshengbao', 'xinxinxinwen')",0.25435624096124987
+"('beijingribao', 'xinxinxinwen')",0.2515040764755102
+"('jiangshengbao', 'yuehuabao')",0.24229474393503078
+"('beijingribao', 'jiangshengbao')",0.19300554370124204

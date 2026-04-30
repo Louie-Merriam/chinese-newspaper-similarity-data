@@ -1,0 +1,22 @@
+pair_vision,vision,pair_text,text
+beijingribao vs shenbao,0.601545514,hunan-guomin-ribao vs xinxinxinwen,0.322790586
+shangwu-ribao vs xinxinxinwen,0.60123703,hunan-guomin-ribao vs shenbao,0.290807946
+hunan-guomin-ribao vs xinxinxinwen,0.582124819,shenbao vs xinxinxinwen,0.245987777
+hunan-guomin-ribao vs shangwu-ribao,0.550898312,hunan-guomin-ribao vs shangwu-ribao,0.217277016
+beijingribao vs shangwu-ribao,0.500680756,beijingribao vs shenbao,0.204629618
+shangwu-ribao vs shenbao,0.499407289,shangwu-ribao vs shenbao,0.202371463
+shenbao vs xinxinxinwen,0.459248074,shangwu-ribao vs xinxinxinwen,0.194882032
+shangwu-ribao vs yuehuabao,0.439660484,hunan-guomin-ribao vs jiangshengbao,0.187063207
+hunan-guomin-ribao vs shenbao,0.438194454,jiangshengbao vs shenbao,0.167015837
+beijingribao vs hunan-guomin-ribao,0.433928287,beijingribao vs hunan-guomin-ribao,0.154847081
+hunan-guomin-ribao vs yuehuabao,0.408246743,shenbao vs yuehuabao,0.152896369
+beijingribao vs yuehuabao,0.406600868,hunan-guomin-ribao vs yuehuabao,0.151468903
+beijingribao vs xinxinxinwen,0.406288484,jiangshengbao vs xinxinxinwen,0.145611147
+jiangshengbao vs shangwu-ribao,0.405580286,beijingribao vs shangwu-ribao,0.1372589
+xinxinxinwen vs yuehuabao,0.397318729,jiangshengbao vs shangwu-ribao,0.123327127
+shenbao vs yuehuabao,0.394595994,xinxinxinwen vs yuehuabao,0.105707069
+jiangshengbao vs xinxinxinwen,0.382783036,beijingribao vs yuehuabao,0.105464957
+jiangshengbao vs shenbao,0.372187753,shangwu-ribao vs yuehuabao,0.102946239
+jiangshengbao vs yuehuabao,0.369204366,jiangshengbao vs yuehuabao,0.097560768
+hunan-guomin-ribao vs jiangshengbao,0.367318779,beijingribao vs xinxinxinwen,0.096719668
+beijingribao vs jiangshengbao,0.294224502,beijingribao vs jiangshengbao,0.091786586
